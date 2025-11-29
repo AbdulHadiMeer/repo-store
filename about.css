@@ -1,0 +1,100 @@
+body{
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#333;
+    color: white;
+    transition: background-color 0.5s ease;
+    scroll-behavior: smooth;
+    animation: fadeInUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+.h-1{
+    display: flex;
+    justify-content: center;
+    color: rgb(230, 184, 0);
+    font-size: 80px;
+    text-shadow: 2px 2px 2px rgb(230, 184, 0);
+}
+.container{
+ display: flex;
+ justify-content: center;
+ font-size: 30px;   
+ border: 2px solid #555;
+ background-color: #555;
+ width: 1200px;
+ margin-left: 50px;
+ padding: 10px;
+ border-radius: 16px;
+   box-shadow:4px 4px 4px #666;
+   transition: transform 1s ease;
+}
+.container:hover{
+    transform: scale(1.02);
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 0;
+    }
+    
+    .Logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .MS {
+        font-size: 22px;
+    }
+
+    .nav__list {
+        /* Stack navigation items vertically to save space */
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        font-size: 16px;
+    }
+    
+    .nav__item, .nav__1item {
+        width: 90%; /* Full width for clickable area */
+        text-align: center;
+    }
+    
+    .nav__link, .nav__link1 {
+        display: block; /* Make links take full width of li */
+        padding: 8px;
+    }
+    
+    .h-1 {
+        margin-top: 220px; /* Space for the new stacked header */
+        font-size: 35px; /* Reduced for mobile screen */
+        padding: 0 10px;
+    }
+
+    .back-h {
+        font-size: 70px; /* Reduced for mobile screen */
+        margin-top: -45px; /* Adjusted overlap */
+        overflow: hidden; /* Hide overflow to prevent horizontal scroll */
+    }
+
+    .p-1 {
+        font-size: 18px;
+        margin-top: -10px;
+        padding: 0 10px;
+    }
+
+    .child-1 {
+        width: 150px;
+        font-size: 16px;
+        padding: 0.5rem 1.5rem;
+    }
+}
